@@ -13,7 +13,7 @@ This project is a modified version of the original maze solving program from the
 ### Installation
 1. Clone the repository:
    ```sh
-   git clone https://github.com/your-username/maze.git
+   g[it clone https://github.com/david15tonon/maze.git](https://github.com/david15tonon/Maze)
    ```
 2. Navigate to the project directory:
    ```sh
